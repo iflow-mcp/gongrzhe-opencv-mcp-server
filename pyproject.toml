@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "opencv-mcp-server"
+name = "iflow-mcp_gongrzhe-opencv-mcp-server"
 version = "0.1.2"
 authors = [
     {name = "GongRzhe", email = "gongrzhe@gmail.com"},
@@ -28,3 +28,6 @@ dependencies = [
 
 [project.scripts]
 opencv-mcp-server = "opencv_mcp_server.main:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["opencv_mcp_server"]
